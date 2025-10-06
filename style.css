@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat";
+}
+.container {
+  position: relative;
+  height: 100vh;
+  background-color: #093545;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.header {
+  margin-bottom: 3rem;
+}
+.header h1 {
+  font-size: 64px;
+  font-weight: 400;
+}
+.form-group {
+  margin-top: 2rem;
+}
+.input-field {
+  width: 300px;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background-color: #224957;
+}
+.input-field:focus {
+  outline: none;
+}
+.input-field-password {
+  margin-top: 2rem;
+}
+.input-field::placeholder {
+  color: white;
+}
+.end-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+.end-container label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+.custom-checkbox {
+  position: relative;
+  padding-left: 25px;
+  cursor: pointer;
+}
+
+.custom-checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+.checkmark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 18px;
+  width: 18px;
+  background-color: #224957;
+  border-radius: 4px;
+}
+.checkmark::after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+.custom-checkbox input:checked ~ .checkmark::after {
+  display: block;
+}
+.custom-checkbox .checkmark::after {
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.forgot-password {
+  color: #20df7f;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.login-button {
+  margin-top: 1rem;
+  width: 300px;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  background-color: #20df7f;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.circle-button {
+  position: fixed;
+  bottom: 3vw;
+  left: 3vw;
+  width: 2vw;
+  height: 2vw;
+  min-width: 30px;
+  min-height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(to right, #2d2d2d 50%, white 50%);
+  border: 0.6vw solid #2d2d2d;
+  box-shadow: 0 0 0 0.5vw white;
+  cursor: pointer;
+}
+.background-image {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+}
+.w-100 {
+  width: 100%;
+}
